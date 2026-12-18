@@ -159,3 +159,16 @@ header p {
   mix-blend-mode: screen;
   z-index: 1;
 }
+/* --- Entries (research / notes / writing) --- */
+.entry { max-width: 640px; margin-bottom: 36px; font-size: 0.95rem; line-height: 1.55; }
+.entry h2 { font-size: 1.05rem; font-weight: 800; margin: 0 0 4px 0; }
+.entry .meta { color: #888; font-size: 0.8rem; margin: 0 0 8px 0; font-family: 'Helvetica Neue', sans-serif; }
+.entry a { color: #000; }
+.lede { max-width: 640px; font-size: 0.95rem; line-height: 1.55; margin-bottom: 36px; }
+.lede a { color: #000; }
+@media (max-width: 700px) {
+  body { padding: 24px 16px; }
+  header { flex-wrap: wrap; gap: 16px; }
+  .glass-panel { padding: 1.25rem; }
+  .nav-tabs { flex-wrap: wrap; gap: 16px; }
+}

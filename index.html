@@ -3,38 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:ital,wght@0,200..900;1,200..900&display=swap"
-    rel="stylesheet"
-  />
-
+  <link href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-
-  <title>rw-portfolio</title>
-
+  <title>Riley Wang - Economics</title>
   <style>
-    /* Canvas fixed at top-left corner, small size */
-    canvas {
-      position: fixed !important;
-      top: 0;
-      left: 0;
-      width: 300px !important;
-      height: 300px !important;
-      z-index: 0;
-      pointer-events: none;
-      border-radius: 16px;
-      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
-      background: transparent;
-    }
-
-    /* Glass panel content above canvas */
-    .glass-panel {
-      position: relative;
-      z-index: 1;
-    }
+    canvas { position: fixed !important; top: 0; left: 0; width: 300px !important; height: 300px !important; z-index: 0; pointer-events: none; border-radius: 16px; box-shadow: 0 4px 30px rgba(0,0,0,0.1); background: transparent; }
+    .glass-panel { position: relative; z-index: 1; }
   </style>
 </head>
 <body>
@@ -44,19 +20,27 @@
       <p><span class="highlight-link">RILEY&nbsp;WANG</span></p>
       <div class="vertical-divider"></div>
       <p>
-        I observe how people imagine the future of communication, governance, and cooperation,
-        especially in Web3. I hope to help by telling stories or
-        <a href="projects.html" class="highlight-link">building connections</a>,
-        using my background in economics, mathematics, and anthropology.
+        I am an economics researcher at Emory University studying the industrial
+        organization of privacy and digital platforms: consent design, platform
+        rules, and market design. I also build the tools my research needs, from
+        data pipelines to live web products.
       </p>
     </header>
 
     <nav class="nav-tabs">
+      <a href="research.html">Research</a>
+      <a href="notes.html">Notes</a>
+      <a href="projects.html">Builds</a>
+      <a href="writing.html">Writing</a>
       <a href="https://drive.google.com/file/d/12o3eiAZY1v4LsN5u_KpmFJ7Ix3ya0vEd/view?usp=sharing">CV</a>
-      <a href="projects.html">Projects</a>
-      <a href="writing.html" class="highlight-link">Writing</a>
       <a href="https://www.instagram.com/daiwei_riley_wang/">Arts</a>
     </nav>
+
+    <section class="entry">
+      <h2>Now</h2>
+      <p>Honors thesis on the IO of privacy (advisor: Dr. Arbatskaya), extending from GDPR consent interfaces to privacy in LLM tool use. Self-studying Ellison's IO and Wolitzky's Networks this winter; returning to Emory in Spring 2027, graduating Fall 2027. Previously: Research Assistant at UNC Kenan-Flagler; research and policy work with Gambia Garden (GGIDC).</p>
+      <p><a href="research.html" class="highlight-link">Research</a> · <a href="notes.html">Study notes</a> · <a href="projects.html">Things I have built</a></p>
+    </section>
 
     <section class="contact">
       <h2>Contact</h2>
@@ -65,11 +49,7 @@
       <p>LinkedIn: <a href="https://linkedin.com/in/riley-wang-a06640298" target="_blank">linkedin.com/in/riley-wang-a06640298</a></p>
     </section>
   </div>
-
-  <!-- p5.js library -->
   <script src="https://cdn.jsdelivr.net/npm/p5@1.6.0/lib/p5.min.js"></script>
-
-  <!-- Your banner animation -->
   <script src="banner.js"></script>
 </body>
 </html>
